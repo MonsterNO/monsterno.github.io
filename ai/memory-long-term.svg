@@ -1,43 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="短期记忆与长期记忆的作用域对比">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="FIG">
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#fbfcff"/><stop offset="0.55" stop-color="#f5f8ff"/><stop offset="1" stop-color="#edf1fd"/>
+    </linearGradient>
+    <radialGradient id="orbB"><stop offset="0" stop-color="#7d90e8" stop-opacity="0.16"/><stop offset="1" stop-color="#7d90e8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbG"><stop offset="0" stop-color="#25b3a0" stop-opacity="0.18"/><stop offset="1" stop-color="#25b3a0" stop-opacity="0"/></radialGradient>
+    <filter id="panel" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="9" stdDeviation="15" flood-color="#1f2a44" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6fd6"/>
+    </marker>
+    <marker id="arwG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#25b3a0"/>
+    </marker>
+    <marker id="arwGrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b6c0d4"/>
     </marker>
   </defs>
+  <rect x="0" y="0" width="1200" height="480" fill="url(#bg)"/>
+  <circle cx="170" cy="80" r="230" fill="url(#orbB)"/>
+  <circle cx="1150" cy="470" r="210" fill="url(#orbG)"/>
+  <text x="600" y="52" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="26" font-weight="800" fill="#1f2a44">短期跟 thread，长期跟 namespace</text>
+  <path d="M500,72 C548,80 652,80 700,70" fill="none" stroke="#25b3a0" stroke-width="4" stroke-linecap="round"/>
+  <g>
+    <path d="M68,94 H1132 A20,20 0 0 1 1152,114 V414 A24,24 0 0 1 1128,438 H66 A18,18 0 0 1 48,420 V120 A26,26 0 0 1 68,94 Z"
+          fill="#eef2fd" filter="url(#panel)"/>
+    <path d="M68,86 H1132 A20,20 0 0 1 1152,106 V414 A24,24 0 0 1 1128,438 H66 A18,18 0 0 1 48,420 V112 A26,26 0 0 1 68,86 Z"
+          fill="#ffffff" stroke="#e6ebfb" stroke-width="1.2"/>
+  </g>
+  <rect x="968" y="78" width="66" height="18" rx="3" fill="#e9f8f3" stroke="#bfe9df" stroke-width="1"
+        opacity="0.9" transform="rotate(-11 1001 87)"/>  <ellipse cx="240" cy="228" rx="58" ry="36" fill="#e9f8f3"/>
+  <g transform="translate(206,206)">
+    <path d="M12,0 H54 A12,12 0 0 1 66,12 V30 A12,12 0 0 1 54,42 H30 L20,52 L22,42 H12 A12,12 0 0 1 0,30 V12 A12,12 0 0 1 12,0 Z"
+          fill="#ffffff" stroke="#25b3a0" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M16,16 H50 M16,26 H38" fill="none" stroke="#bfe9df" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <text x="240" y="296" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#8b96ad">会话 A</text>
+  <text x="240" y="314" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="10.5" fill="#aab4c8">thread t1</text>
 
-  <rect x="0.5" y="0.5" width="1199" height="429" rx="16" fill="#ffffff" stroke="#e5e7eb"/>
+  <ellipse cx="600" cy="228" rx="62" ry="38" fill="#eef2fe"/>
+  <g transform="translate(576,204)">
+    <rect x="0" y="6" width="48" height="40" rx="8" fill="#ffffff" stroke="#5b6fd6" stroke-width="2.2"/>
+    <path d="M0,18 H48" fill="none" stroke="#c9d4f3" stroke-width="2"/>
+    <rect x="8" y="26" width="32" height="12" rx="3" fill="#eef2fe" stroke="#c9d4f3" stroke-width="1.6"/>
+    <path d="M24,6 V0" fill="none" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <text x="600" y="296" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#8b96ad">Store</text>
+  <text x="600" y="314" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="10.5" fill="#aab4c8">namespace u1</text>
 
-  <text x="40" y="50" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#111827">短期记忆跟 thread 走，长期记忆跟 namespace 走</text>
+  <ellipse cx="960" cy="228" rx="58" ry="36" fill="#e9f8f3"/>
+  <g transform="translate(926,206)">
+    <path d="M12,0 H54 A12,12 0 0 1 66,12 V30 A12,12 0 0 1 54,42 H30 L20,52 L22,42 H12 A12,12 0 0 1 0,30 V12 A12,12 0 0 1 12,0 Z"
+          fill="#ffffff" stroke="#25b3a0" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M16,16 H50 M16,26 H38" fill="none" stroke="#bfe9df" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <text x="960" y="296" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#8b96ad">会话 B</text>
+  <text x="960" y="314" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="10.5" fill="#aab4c8">thread t2</text>
 
-  <!-- 会话 A -->
-  <rect x="30" y="78" width="265" height="150" rx="10" fill="#f8fafc" stroke="#d8dee4"/>
-  <text x="46" y="108" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700" fill="#6b7280">会话 A</text>
-  <text x="46" y="136" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#4b5563">thread_id = t1</text>
-  <text x="46" y="162" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#4b5563">checkpointer 只存 t1 的快照</text>
-  <text x="46" y="188" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#4b5563">换 thread 就读不到</text>
+  <path d="M298,228 H534" fill="none" stroke="#5b6fd6" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arw)"/>
+  <text x="416" y="216" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="11" fill="#8b96ad">put</text>
+  <path d="M662,228 H898" fill="none" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arwG)"/>
+  <text x="780" y="216" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="11" fill="#8b96ad">get</text>
 
-  <line x1="297" y1="153" x2="377" y2="153" stroke="#9ca3af" stroke-width="1.5" marker-end="url(#arrow)"/>
-  <text x="337" y="143" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#6b7280">put</text>
 
-  <!-- Store -->
-  <rect x="385" y="78" width="430" height="150" rx="10" fill="#f8fafc" stroke="#d8dee4"/>
-  <text x="401" y="108" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700" fill="#d97706">Store（长期记忆）</text>
-  <text x="401" y="136" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#4b5563">namespace = (“u1”, “memories”)</text>
-  <text x="401" y="162" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#4b5563">key = 一条记忆的唯一标识</text>
-  <text x="401" y="188" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#4b5563">value = 字典，存偏好与事实</text>
-
-  <line x1="817" y1="153" x2="897" y2="153" stroke="#9ca3af" stroke-width="1.5" marker-end="url(#arrow)"/>
-  <text x="857" y="143" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#6b7280">get</text>
-
-  <!-- 会话 B -->
-  <rect x="905" y="78" width="265" height="150" rx="10" fill="#f8fafc" stroke="#d8dee4"/>
-  <text x="921" y="108" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700" fill="#16a34a">会话 B（新开）</text>
-  <text x="921" y="136" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#4b5563">thread_id = t2</text>
-  <text x="921" y="162" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#4b5563">只要 user_id 相同</text>
-  <text x="921" y="188" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#4b5563">就能读到 A 写下的记忆</text>
-
-  <rect x="20" y="270" width="1160" height="130" rx="12" fill="none" stroke="#d8dee4" stroke-dasharray="6 4"/>
-  <text x="44" y="302" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#374151">Checkpointer 和 Store 可以同时用：前者记住“这次聊了什么”，后者记住“这个人是谁”</text>
-  <text x="44" y="330" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#374151">Store 与 thread_id 无关，只认 namespace；namespace 不带 user_id，所有用户就会共用一份数据</text>
-  <text x="44" y="358" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#374151">InMemoryStore 重启即丢，生产要换成 PostgresStore、RedisStore 这类持久化实现</text>
+  <path d="M330,404 L322,414 M342,410 L334,420" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+  <path d="M870,404 L878,414 M858,410 L866,420" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" opacity="0.45"/>
+  <rect x="380" y="404" width="440" height="30" rx="15" fill="#eef2fe"/>
+  <text x="600" y="424" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#4b5b7a">换会话也记得你</text>
+  <g transform="translate(1078,362)">
+    <path d="M-13,0 H13 L9.5,15 H-9.5 Z" fill="#eef2fe" stroke="#c9d4f3" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M0,-2 C-9,-9 -8,-22 -1,-29 C6,-22 7,-9 0,-2 Z" fill="#8fd8c8" opacity="0.85"/>
+    <path d="M-1,-3 C-11,-6 -19,-15 -19,-24 C-9,-21 -2,-12 -1,-3 Z" fill="#25b3a0" opacity="0.45"/>
+    <path d="M1,-3 C11,-6 19,-15 19,-24 C9,-21 2,-12 1,-3 Z" fill="#25b3a0" opacity="0.3"/>
+  </g>
+  <path d="M262,150 C263,144 263,144 269,143 C263,142 263,142 262,136 C261,142 261,142 255,143 C261,144 261,144 262,150 Z"
+        fill="#25b3a0" opacity="0.5"/>
+  <path d="M120,352 C121,347 121,347 125,346 C121,345 121,345 120,341 C119,345 119,345 115,346 C119,347 119,347 120,352 Z"
+        fill="#25b3a0" opacity="0.4"/>
 </svg>

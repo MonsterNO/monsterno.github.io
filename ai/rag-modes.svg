@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="2-Step RAG 与 Agentic RAG 对比">
+  <defs>
+    <filter id="panel" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#1f2a44" flood-opacity="0.07"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1f2a44" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arw" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8.5" markerHeight="8.5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6fd6"/>
+    </marker>
+    <marker id="arwg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8.5" markerHeight="8.5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7f8fe6"/>
+    </marker>
+
+    <g id="sym-bubble">
+      <path d="M13,39 L9,48 L25,39" fill="#ffffff" stroke="#cbd6f4" stroke-width="1.5" stroke-linejoin="round"/>
+      <rect x="0" y="0" width="60" height="40" rx="13" fill="#ffffff" stroke="#cbd6f4" stroke-width="1.5" filter="url(#soft)"/>
+      <rect x="11" y="11" width="30" height="4.5" rx="2.25" fill="#cdd8f6"/>
+      <rect x="11" y="22" width="19" height="4.5" rx="2.25" fill="#cdd8f6"/>
+    </g>
+
+    <g id="sym-docs">
+      <rect x="12" y="2" width="44" height="58" rx="6" fill="#dfe6fb" transform="rotate(10 34 31)"/>
+      <rect x="8" y="6" width="44" height="58" rx="6" fill="#ffffff" stroke="#d5dff8" stroke-width="1.5" transform="rotate(-7 30 35)"/>
+      <rect x="3" y="10" width="44" height="58" rx="6" fill="#ffffff" stroke="#c9d4f3" stroke-width="1.5" filter="url(#soft)"/>
+      <rect x="12" y="24" width="26" height="4" rx="2" fill="#dbe3f9"/>
+      <rect x="12" y="34" width="18" height="4" rx="2" fill="#a9ecd9"/>
+      <rect x="12" y="44" width="22" height="4" rx="2" fill="#dbe3f9"/>
+    </g>
+
+    <g id="sym-magnifier">
+      <path d="M23,23 L32,32" stroke="#25b3a0" stroke-width="4.5" stroke-linecap="round"/>
+      <circle cx="14" cy="14" r="12" fill="#e9f8f3" stroke="#25b3a0" stroke-width="3.8"/>
+      <path d="M9,11 q2,-4 6,-3" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <g id="sym-robot">
+      <path d="M27,10 L27,3" stroke="#5b6fd6" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="27" cy="3" r="3.2" fill="#25b3a0"/>
+      <rect x="0" y="17" width="5" height="15" rx="2.5" fill="#8fa0ec"/>
+      <rect x="49" y="17" width="5" height="15" rx="2.5" fill="#8fa0ec"/>
+      <rect x="6" y="15" width="42" height="27" rx="11" fill="#5b6fd6" filter="url(#soft)"/>
+      <circle cx="19" cy="27" r="4.2" fill="#ffffff"/>
+      <circle cx="35" cy="27" r="4.2" fill="#ffffff"/>
+      <path d="M21,35 q6,4 12,0" fill="none" stroke="#c7d2f7" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+
+    <g id="sym-check">
+      <circle cx="8" cy="8" r="8" fill="#16a34a"/>
+      <path d="M4.5,8.5 L7,11 L11.8,5.4" fill="none" stroke="#ffffff" stroke-width="1.9"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <g id="sym-star">
+      <path d="M0,-5 L1.3,-1.3 L5,0 L1.3,1.3 L0,5 L-1.3,1.3 L-5,0 L-1.3,-1.3 z" fill="#25b3a0" opacity="0.55"/>
+    </g>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="480" fill="#f7f9ff"/>
+
+  <text x="600" y="62" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="26" font-weight="800" fill="#1f2a44">检索由谁决定：直线，还是循环</text>
+  <path d="M534,80 C566,88 634,88 668,78" fill="none" stroke="#25b3a0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M498,48 L486,41 M506,58 L494,51" stroke="#25b3a0" stroke-width="2.6" stroke-linecap="round" opacity="0.7"/>
+  <path d="M702,50 L714,43 M694,60 L706,53" stroke="#8fa0ec" stroke-width="2.6" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- 左：2-Step -->
+  <rect x="48" y="100" width="536" height="336" rx="18" fill="#ffffff" stroke="#e6ebfb" filter="url(#panel)"/>
+  <circle cx="86" cy="142" r="15" fill="#5b6fd6"/>
+  <text x="86" y="147" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="15" font-weight="700" fill="#ffffff">1</text>
+  <text x="112" y="148" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="16" font-weight="700" fill="#1f2a44">2-Step RAG</text>
+
+  <ellipse cx="141" cy="286" rx="62" ry="38" fill="#e9f8f3"/>
+  <ellipse cx="292" cy="282" rx="70" ry="40" fill="#eef2fe"/>
+  <ellipse cx="477" cy="286" rx="62" ry="38" fill="#e9f8f3"/>
+
+  <use href="#sym-bubble" transform="translate(94,256) scale(1.5)"/>
+  <use href="#sym-star" transform="translate(112,246) scale(0.9)"/>
+  <use href="#sym-star" transform="translate(170,240) scale(0.6)"/>
+
+  <path d="M190,288 L238,288" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+
+  <use href="#sym-docs" transform="translate(258,242) scale(1.35)"/>
+  <use href="#sym-magnifier" transform="translate(322,286) scale(1.55)"/>
+
+  <path d="M378,288 L424,288" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+
+  <use href="#sym-bubble" transform="translate(430,256) scale(1.5)"/>
+  <use href="#sym-check" transform="translate(508,248) scale(1.4)"/>
+  <use href="#sym-star" transform="translate(520,300) scale(0.7)"/>
+
+  <text x="139" y="350" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" fill="#6b7ba0">提问</text>
+  <text x="302" y="350" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" fill="#6b7ba0">查知识库</text>
+  <text x="477" y="350" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" fill="#6b7ba0">回答</text>
+
+  <rect x="166" y="386" width="300" height="32" rx="16" fill="#eef2fe"/>
+  <text x="316" y="407" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" font-weight="600" fill="#4b5b7a">一次到底，不会回头再查</text>
+  <path d="M142,402 L130,396 M148,412 L136,406" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" opacity="0.7"/>
+  <path d="M490,402 L502,396 M484,412 L496,406" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- 右：Agentic -->
+  <rect x="616" y="100" width="536" height="336" rx="18" fill="#ffffff" stroke="#e6ebfb" filter="url(#panel)"/>
+  <circle cx="654" cy="142" r="15" fill="#5b6fd6"/>
+  <text x="654" y="147" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="15" font-weight="700" fill="#ffffff">2</text>
+  <text x="680" y="148" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="16" font-weight="700" fill="#1f2a44">Agentic RAG</text>
+
+  <ellipse cx="706" cy="284" rx="62" ry="40" fill="#eef2fe"/>
+  <ellipse cx="866" cy="282" rx="70" ry="40" fill="#e9f8f3"/>
+  <ellipse cx="1046" cy="286" rx="62" ry="38" fill="#e9f8f3"/>
+
+  <use href="#sym-robot" transform="translate(660,246) scale(1.7)"/>
+  <use href="#sym-star" transform="translate(662,236) scale(0.7)"/>
+
+  <path d="M756,288 L806,288" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+
+  <use href="#sym-docs" transform="translate(830,242) scale(1.35)"/>
+  <use href="#sym-magnifier" transform="translate(894,286) scale(1.55)"/>
+
+  <path d="M952,288 L996,288" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+
+  <use href="#sym-bubble" transform="translate(1002,256) scale(1.5)"/>
+  <use href="#sym-check" transform="translate(1080,248) scale(1.4)"/>
+
+  <path d="M1046,256 C1046,212 706,212 706,244" fill="none" stroke="#7f8fe6"
+        stroke-width="2.2" stroke-dasharray="7 6" stroke-linecap="round" marker-end="url(#arwg)"/>
+  <text x="876" y="192" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12" font-weight="600" fill="#6b7ba0">没查到就再查一次</text>
+
+  <text x="706" y="350" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" fill="#6b7ba0">自己决定</text>
+  <text x="866" y="350" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" fill="#6b7ba0">查知识库</text>
+  <text x="1046" y="350" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" fill="#6b7ba0">回答</text>
+
+  <rect x="734" y="386" width="300" height="32" rx="16" fill="#eef2fe"/>
+  <text x="884" y="407" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" font-weight="600" fill="#4b5b7a">查不查、查几次，模型自己定</text>
+  <path d="M710,402 L698,396 M716,412 L704,406" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" opacity="0.7"/>
+  <path d="M1058,402 L1070,396 M1052,412 L1064,406" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" opacity="0.7"/>
+</svg>

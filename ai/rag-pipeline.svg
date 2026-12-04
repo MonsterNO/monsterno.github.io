@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="两段式 RAG 管道">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#fbfcff"/><stop offset="0.55" stop-color="#f5f8ff"/><stop offset="1" stop-color="#edf1fd"/>
+    </linearGradient>
+    <radialGradient id="orbB"><stop offset="0" stop-color="#7d90e8" stop-opacity="0.16"/><stop offset="1" stop-color="#7d90e8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbG"><stop offset="0" stop-color="#25b3a0" stop-opacity="0.18"/><stop offset="1" stop-color="#25b3a0" stop-opacity="0"/></radialGradient>
+    <filter id="panel" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="9" stdDeviation="15" flood-color="#1f2a44" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6fd6"/>
+    </marker>
+    <marker id="arwG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#25b3a0"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="480" fill="url(#bg)"/>
+  <circle cx="160" cy="70" r="220" fill="url(#orbB)"/>
+  <circle cx="1160" cy="470" r="200" fill="url(#orbG)"/>
+
+  <text x="600" y="52" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="26" font-weight="800" fill="#1f2a44">两段 RAG：建库慢一次，问答快到底</text>
+  <path d="M452,72 C492,80 708,80 748,70" fill="none" stroke="#25b3a0" stroke-width="4" stroke-linecap="round"/>
+
+  <g>
+    <path d="M68,94 H1132 A20,20 0 0 1 1152,114 V414 A24,24 0 0 1 1128,438 H66 A18,18 0 0 1 48,420 V120 A26,26 0 0 1 68,94 Z"
+          fill="#eef2fd" filter="url(#panel)"/>
+    <path d="M68,86 H1132 A20,20 0 0 1 1152,106 V414 A24,24 0 0 1 1128,438 H66 A18,18 0 0 1 48,420 V112 A26,26 0 0 1 68,86 Z"
+          fill="#ffffff" stroke="#e6ebfb" stroke-width="1.2"/>
+  </g>
+
+  <text x="150" y="152" font-family="Inter, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#25b3a0">离线 · 建库</text>
+  <text x="150" y="170" font-family="Inter, 'PingFang SC', sans-serif" font-size="10.5" fill="#aab4c8">资料变了才跑</text>
+  <text x="150" y="342" font-family="Inter, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#5b6fd6">在线 · 问答</text>
+  <text x="150" y="360" font-family="Inter, 'PingFang SC', sans-serif" font-size="10.5" fill="#aab4c8">每次提问都跑</text>
+
+  <rect x="300" y="132" width="108" height="38" rx="12" fill="#e9f8f3"/>
+  <text x="354" y="156" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#3f7f74">原始文档</text>
+  <rect x="442" y="132" width="108" height="38" rx="12" fill="#eef2fe"/>
+  <text x="496" y="156" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#4b5b7a">切分</text>
+  <rect x="584" y="132" width="108" height="38" rx="12" fill="#eaf0fd"/>
+  <text x="638" y="156" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#4b5b7a">向量化</text>
+  <rect x="726" y="132" width="108" height="38" rx="12" fill="#e9f8f3"/>
+  <text x="780" y="156" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#3f7f74">向量库</text>
+
+  <rect x="300" y="322" width="108" height="38" rx="12" fill="#eef2fe"/>
+  <text x="354" y="346" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#4b5b7a">用户问题</text>
+  <rect x="442" y="322" width="108" height="38" rx="12" fill="#eaf0fd"/>
+  <text x="496" y="346" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#4b5b7a">向量化</text>
+  <rect x="584" y="322" width="108" height="38" rx="12" fill="#eef2fe"/>
+  <text x="638" y="346" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#4b5b7a">检索 top-k</text>
+  <rect x="726" y="322" width="108" height="38" rx="12" fill="#e9f8f3"/>
+  <text x="780" y="346" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#3f7f74">拼提示词</text>
+
+  <path d="M414,151 H434" fill="none" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+  <path d="M556,151 H576" fill="none" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+  <path d="M698,151 H718" fill="none" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+  <path d="M414,341 H434" fill="none" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+  <path d="M556,341 H576" fill="none" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+  <path d="M698,341 H718" fill="none" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+
+  <path d="M638,174 V318" fill="none" stroke="#c9d4f3" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round"/>
+  <text x="650" y="252" font-family="Inter, 'PingFang SC', sans-serif" font-size="11" fill="#8b96ad">同一个模型</text>
+
+  <path d="M790,174 C800,236 740,286 704,316" fill="none" stroke="#25b3a0" stroke-width="2"
+        stroke-dasharray="5 6" stroke-linecap="round" marker-end="url(#arwG)"/>
+  <text x="800" y="256" font-family="Inter, 'PingFang SC', sans-serif" font-size="11" fill="#3f7f74">按问题查</text>
+
+  <path d="M330,400 L322,410 M342,406 L334,416" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+  <path d="M870,400 L878,410 M858,406 L866,416" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+  <rect x="352" y="394" width="496" height="30" rx="15" fill="#eef2fe"/>
+  <text x="600" y="414" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#4b5b7a">建库只做一次，问答每次只查一次</text>
+</svg>

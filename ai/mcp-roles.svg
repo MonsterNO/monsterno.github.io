@@ -1,56 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="MCP 的 Host、Client、Server 三角色">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="Host 管 Client，Client 连 Server">
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#fbfcff"/><stop offset="0.55" stop-color="#f5f8ff"/><stop offset="1" stop-color="#edf1fd"/>
+    </linearGradient>
+    <radialGradient id="orbB"><stop offset="0" stop-color="#7d90e8" stop-opacity="0.16"/><stop offset="1" stop-color="#7d90e8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbG"><stop offset="0" stop-color="#25b3a0" stop-opacity="0.18"/><stop offset="1" stop-color="#25b3a0" stop-opacity="0"/></radialGradient>
+    <filter id="panel" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="9" stdDeviation="15" flood-color="#1f2a44" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6fd6"/>
+    </marker>
+    <marker id="arwG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#25b3a0"/>
+    </marker>
+    <marker id="arwGrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b6c0d4"/>
     </marker>
   </defs>
+  <rect x="0" y="0" width="1200" height="480" fill="url(#bg)"/>
+  <circle cx="170" cy="80" r="230" fill="url(#orbB)"/>
+  <circle cx="1150" cy="470" r="210" fill="url(#orbG)"/>
+  <text x="600" y="52" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="26" font-weight="800" fill="#1f2a44">Host 管 Client，Client 连 Server</text>
+  <path d="M512,70 C552,78 648,78 688,68" fill="none" stroke="#25b3a0" stroke-width="4" stroke-linecap="round"/>
+  <g>
+    <path d="M68,94 H1132 A20,20 0 0 1 1152,114 V414 A24,24 0 0 1 1128,438 H66 A18,18 0 0 1 48,420 V120 A26,26 0 0 1 68,94 Z"
+          fill="#eef2fd" filter="url(#panel)"/>
+    <path d="M68,86 H1132 A20,20 0 0 1 1152,106 V414 A24,24 0 0 1 1128,438 H66 A18,18 0 0 1 48,420 V112 A26,26 0 0 1 68,86 Z"
+          fill="#ffffff" stroke="#e6ebfb" stroke-width="1.2"/>
+  </g>
+  <rect x="968" y="78" width="66" height="18" rx="3" fill="#e9f8f3" stroke="#bfe9df" stroke-width="1"
+        opacity="0.9" transform="rotate(-11 1001 87)"/>  <ellipse cx="200" cy="228" rx="56" ry="36" fill="#eaf0fd"/>
+  <g transform="translate(178,206)">
+    <rect x="0" y="0" width="44" height="14" rx="4" fill="#ffffff" stroke="#5b6fd6" stroke-width="2.2"/>
+    <rect x="0" y="18" width="44" height="14" rx="4" fill="#ffffff" stroke="#5b6fd6" stroke-width="2.2"/>
+    <rect x="0" y="36" width="44" height="14" rx="4" fill="#ffffff" stroke="#25b3a0" stroke-width="2.2"/>
+    <circle cx="8" cy="7" r="2" fill="#25b3a0"/><circle cx="8" cy="25" r="2" fill="#25b3a0"/>
+  </g>
+  <text x="200" y="296" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#8b96ad">Server</text>
+  <text x="200" y="314" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="10.5" fill="#aab4c8">对外提供能力</text>
 
-  <rect x="0.5" y="0.5" width="1199" height="429" rx="16" fill="#ffffff" stroke="#e5e7eb"/>
+  <ellipse cx="480" cy="228" rx="56" ry="36" fill="#e9f8f3"/>
+  <g transform="translate(456,206)">
+    <rect x="4" y="0" width="20" height="26" rx="6" fill="#ffffff" stroke="#25b3a0" stroke-width="2.2"/>
+    <path d="M9,26 V34 M19,26 V34" fill="none" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M24,13 H40" fill="none" stroke="#5b6fd6" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="43" cy="13" r="3" fill="#5b6fd6"/>
+  </g>
+  <text x="480" y="296" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#8b96ad">Client</text>
+  <text x="480" y="314" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="10.5" fill="#aab4c8">stdio / http</text>
 
-  <text x="40" y="45" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#111827">MCP 的三个角色：Host 管 Client，Client 连 Server</text>
+  <ellipse cx="760" cy="228" rx="60" ry="38" fill="#eef2fe"/>
+  <g transform="translate(732,204)">
+    <rect x="0" y="0" width="56" height="42" rx="9" fill="#ffffff" stroke="#5b6fd6" stroke-width="2.2"/>
+    <path d="M0,13 H56" fill="none" stroke="#c9d4f3" stroke-width="2"/>
+    <circle cx="9" cy="6.5" r="2.2" fill="#25b3a0"/>
+    <circle cx="26" cy="28" r="5" fill="#e9f8f3" stroke="#25b3a0" stroke-width="1.8"/>
+    <circle cx="44" cy="28" r="5" fill="#eaf0fd" stroke="#5b6fd6" stroke-width="1.8"/>
+  </g>
+  <text x="760" y="296" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#8b96ad">Host</text>
+  <text x="760" y="314" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="10.5" fill="#aab4c8">管多个 Client</text>
 
-  <!-- Host -->
-  <rect x="30" y="64" width="430" height="290" rx="12" fill="none" stroke="#d8dee4" stroke-dasharray="6 4"/>
-  <text x="50" y="94" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" fill="#2496ed">MCP Host（Agent / AI 应用）</text>
-  <text x="50" y="112" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#6b7280">一个 Host 可以管多个 Client</text>
+  <ellipse cx="1030" cy="228" rx="56" ry="36" fill="#eaf0fd"/>
+  <g transform="translate(1008,208)">
+    <path d="M22,10 V3" fill="none" stroke="#5b6fd6" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="22" cy="3" r="3.4" fill="#25b3a0"/>
+    <rect x="4" y="10" width="36" height="28" rx="10" fill="#ffffff" stroke="#5b6fd6" stroke-width="2.2"/>
+    <circle cx="15" cy="24" r="3.2" fill="#5b6fd6"/><circle cx="29" cy="24" r="3.2" fill="#5b6fd6"/>
+    <path d="M17,32 H27" fill="none" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <text x="1030" y="296" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#8b96ad">模型</text>
+  <text x="1030" y="314" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="10.5" fill="#aab4c8">直接调 Tool</text>
 
-  <rect x="50" y="128" width="180" height="96" rx="9" fill="#f8fafc" stroke="#d8dee4"/>
-  <text x="64" y="158" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#6b7280">Client A</text>
-  <text x="64" y="182" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#4b5563">type: stdio</text>
-  <text x="64" y="206" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#4b5563">拉取 Tool 列表</text>
+  <path d="M256,228 H418" fill="none" stroke="#5b6fd6" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arw)"/>
+  <text x="337" y="216" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="11" fill="#8b96ad">拉清单</text>
+  <path d="M536,228 H694" fill="none" stroke="#5b6fd6" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arw)"/>
+  <text x="615" y="216" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="11" fill="#8b96ad">交给模型</text>
+  <path d="M820,228 H968" fill="none" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arwG)"/>
+  <text x="894" y="216" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="11" fill="#8b96ad">调用</text>
 
-  <rect x="250" y="128" width="190" height="96" rx="9" fill="#f8fafc" stroke="#d8dee4"/>
-  <text x="264" y="158" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#6b7280">Client B</text>
-  <text x="264" y="182" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#4b5563">type: streamable_http</text>
-  <text x="264" y="206" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#4b5563">拉取 Tool 列表</text>
-
-  <rect x="50" y="242" width="390" height="90" rx="9" fill="#f8fafc" stroke="#d8dee4"/>
-  <text x="64" y="272" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" fill="#6b7280">Agent</text>
-  <text x="64" y="296" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#4b5563">把拿到的 Tool 交给大模型调用，不需要自己写 tool 定义</text>
-  <text x="64" y="318" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#4b5563">LangChain 里就是 create_agent(tools=await client.get_tools())</text>
-
-  <line x1="442" y1="176" x2="612" y2="176" stroke="#9ca3af" stroke-width="1.5" marker-end="url(#arrow)"/>
-  <line x1="442" y1="290" x2="612" y2="290" stroke="#9ca3af" stroke-width="1.5" marker-end="url(#arrow)"/>
-
-  <!-- Server A -->
-  <rect x="616" y="128" width="250" height="96" rx="10" fill="#f8fafc" stroke="#d8dee4"/>
-  <text x="630" y="158" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#16a34a">Server：Time</text>
-  <text x="630" y="182" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#4b5563">本地子进程，进程间通信</text>
-  <text x="630" y="206" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#4b5563">没有网络延迟</text>
-
-  <!-- Server B -->
-  <rect x="616" y="242" width="250" height="90" rx="10" fill="#f8fafc" stroke="#d8dee4"/>
-  <text x="630" y="272" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#d97706">Server：高德地图</text>
-  <text x="630" y="296" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#4b5563">远端服务，走 HTTP</text>
-  <text x="630" y="318" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#4b5563">有一定网络延迟</text>
-
-  <line x1="892" y1="176" x2="892" y2="286" stroke="#e5e7eb" stroke-width="1"/>
-
-  <text x="916" y="150" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#6b7280">Server 提供能力</text>
-  <text x="916" y="176" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#6b7280">Client 读取 Tool 清单</text>
-  <text x="916" y="202" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#6b7280">Host 把 Tool 交给模型</text>
-  <text x="916" y="238" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#6b7280">谁都不用重复写 tool</text>
-
-  <rect x="20" y="372" width="1160" height="46" rx="10" fill="none" stroke="#d8dee4" stroke-dasharray="6 4"/>
-  <text x="44" y="400" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#374151">同一个 Host 里，stdio 与 streamable_http 两种传输可以混用；Server 换成别人的实现，Host 那段代码不用改</text>
+  <path d="M330,404 L322,414 M342,410 L334,420" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+  <path d="M870,404 L878,414 M858,410 L866,420" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+  <rect x="372" y="398" width="456" height="30" rx="15" fill="#eef2fe"/>
+  <text x="600" y="418" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#4b5b7a">Server 写一遍，谁都直接用</text>
+  <g transform="translate(1078,362)">
+    <path d="M-13,0 H13 L9.5,15 H-9.5 Z" fill="#eef2fe" stroke="#c9d4f3" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M0,-2 C-9,-9 -8,-22 -1,-29 C6,-22 7,-9 0,-2 Z" fill="#8fd8c8" opacity="0.85"/>
+    <path d="M-1,-3 C-11,-6 -19,-15 -19,-24 C-9,-21 -2,-12 -1,-3 Z" fill="#25b3a0" opacity="0.45"/>
+    <path d="M1,-3 C11,-6 19,-15 19,-24 C9,-21 2,-12 1,-3 Z" fill="#25b3a0" opacity="0.3"/>
+  </g>
+  <path d="M262,140 C263,134 263,134 269,133 C263,132 263,132 262,126 C261,132 261,132 255,133 C261,134 261,134 262,140 Z"
+        fill="#25b3a0" opacity="0.5"/>
+  <path d="M120,352 C121,347 121,347 125,346 C121,345 121,345 120,341 C119,345 119,345 115,346 C119,347 119,347 120,352 Z"
+        fill="#25b3a0" opacity="0.4"/>
 </svg>

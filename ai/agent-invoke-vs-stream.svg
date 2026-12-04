@@ -1,37 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="invoke 与 stream_events 的等待差异">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="invoke 与 stream_events">
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/>
-    </marker>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#fbfcff"/><stop offset="0.55" stop-color="#f5f8ff"/><stop offset="1" stop-color="#edf1fd"/>
+    </linearGradient>
+    <radialGradient id="orbB"><stop offset="0" stop-color="#7d90e8" stop-opacity="0.16"/><stop offset="1" stop-color="#7d90e8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbG"><stop offset="0" stop-color="#25b3a0" stop-opacity="0.18"/><stop offset="1" stop-color="#25b3a0" stop-opacity="0"/></radialGradient>
+    <filter id="panel" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="9" stdDeviation="15" flood-color="#1f2a44" flood-opacity="0.06"/>
+    </filter>
   </defs>
+  <rect x="0" y="0" width="1200" height="480" fill="url(#bg)"/>
+  <circle cx="150" cy="70" r="220" fill="url(#orbB)"/>
+  <circle cx="1160" cy="470" r="200" fill="url(#orbG)"/>
 
-  <rect x="0.5" y="0.5" width="1199" height="429" rx="16" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="600" y="50" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="26" font-weight="800" fill="#1f2a44">同一句话，两种等待方式</text>
+  <path d="M508,70 C552,78 648,78 692,68" fill="none" stroke="#25b3a0" stroke-width="4" stroke-linecap="round"/>
 
-  <text x="40" y="48" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#111827">同一句话，两种等待方式</text>
+  <g>
+    <rect x="48" y="94" width="522" height="352" rx="20" fill="#eef2fd"/>
+    <rect x="48" y="86" width="522" height="352" rx="20" fill="#ffffff" stroke="#e6ebfb" stroke-width="1.2" filter="url(#panel)"/>
+    <rect x="590" y="94" width="562" height="352" rx="20" fill="#eef2fd"/>
+    <rect x="590" y="86" width="562" height="352" rx="20" fill="#ffffff" stroke="#e6ebfb" stroke-width="1.2" filter="url(#panel)"/>
+  </g>
 
-  <line x1="140" y1="86" x2="1160" y2="86" stroke="#e5e7eb" stroke-width="1" marker-end="url(#arrow)"/>
-  <text x="1168" y="90" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#9ca3af">时间</text>
+  <circle cx="88" cy="126" r="15" fill="#5b6fd6"/>
+  <text x="88" y="131" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="15" font-weight="700" fill="#ffffff">1</text>
+  <text x="116" y="131" font-family="Inter, 'PingFang SC', sans-serif" font-size="13.5" font-weight="700" fill="#33415c">invoke</text>
 
-  <!-- invoke -->
-  <text x="40" y="142" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#6b7280">invoke</text>
-  <text x="40" y="272" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#2496ed">stream_events</text>
-  <rect x="140" y="112" width="680" height="56" rx="8" fill="#f1f5f9" stroke="#d8dee4"/>
-  <text x="480" y="146" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#6b7280">等待：模型推理 + 工具执行</text>
-  <rect x="840" y="112" width="310" height="56" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
-  <text x="995" y="146" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#15803d">整段文本一次性到达</text>
-  <text x="150" y="192" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#9ca3af">这段时间里，界面上什么都没有</text>
+  <circle cx="630" cy="126" r="15" fill="#5b6fd6"/>
+  <text x="630" y="131" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="15" font-weight="700" fill="#ffffff">2</text>
+  <text x="658" y="131" font-family="Inter, 'PingFang SC', sans-serif" font-size="13.5" font-weight="700" fill="#33415c">stream_events</text>
 
-  <!-- stream_events -->
-  <rect x="160" y="237" width="230" height="56" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
-  <text x="275" y="271" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#15803d">片段 1</text>
-  <rect x="410" y="237" width="230" height="56" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
-  <text x="525" y="271" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#15803d">片段 2</text>
-  <rect x="660" y="237" width="230" height="56" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
-  <text x="775" y="271" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#15803d">片段 3</text>
-  <rect x="910" y="237" width="250" height="56" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
-  <text x="1035" y="271" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#15803d">片段 4 …</text>
-  <text x="170" y="317" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#9ca3af">首字很早就出现，后面边跑边补</text>
+  <ellipse cx="288" cy="228" rx="68" ry="44" fill="#e9f8f3"/>
+  <g transform="translate(242,200)">
+    <path d="M14,0 H78 A14,14 0 0 1 92,14 V40 A14,14 0 0 1 78,54 H42 L28,66 L30,54 H14 A14,14 0 0 1 0,40 V14 A14,14 0 0 1 14,0 Z"
+          fill="#ffffff" stroke="#25b3a0" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M18,16 H72 M18,27 H72 M18,38 H52" fill="none" stroke="#bfe9df" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  <text x="288" y="308" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#8b96ad">整段文本</text>
+  <text x="288" y="326" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="10.5" fill="#aab4c8">一次给全</text>
 
-  <text x="44" y="360" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#374151">invoke 适合脚本、后台任务：拿到完整结果再往下处理，最省事</text>
-  <text x="44" y="388" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#374151">stream_events 适合聊天界面：用户不用干等，工具调用过程也能一条条展示</text>
+  <ellipse cx="748" cy="214" rx="42" ry="28" fill="#e9f8f3" opacity="0.55"/>
+  <g transform="translate(722,198)"><path d="M8,0 H40 A8,8 0 0 1 48,8 V22 A8,8 0 0 1 40,30 H22 L14,37 L16,30 H8 A8,8 0 0 1 0,22 V8 A8,8 0 0 1 8,0 Z" fill="#ffffff" stroke="#bfe9df" stroke-width="2" stroke-linejoin="round" opacity="0.6"/></g>
+  <ellipse cx="834" cy="240" rx="48" ry="30" fill="#e9f8f3" opacity="0.75"/>
+  <g transform="translate(804,222)"><path d="M9,0 H48 A9,9 0 0 1 57,9 V26 A9,9 0 0 1 48,35 H26 L17,43 L19,35 H9 A9,9 0 0 1 0,26 V9 A9,9 0 0 1 9,0 Z" fill="#ffffff" stroke="#bfe9df" stroke-width="2.1" stroke-linejoin="round" opacity="0.85"/></g>
+  <ellipse cx="926" cy="268" rx="54" ry="34" fill="#e9f8f3"/>
+  <g transform="translate(892,248)">
+    <path d="M10,0 H54 A10,10 0 0 1 64,10 V30 A10,10 0 0 1 54,40 H29 L18,49 L20,40 H10 A10,10 0 0 1 0,30 V10 A10,10 0 0 1 10,0 Z" fill="#ffffff" stroke="#25b3a0" stroke-width="2.3" stroke-linejoin="round"/>
+    <path d="M14,14 H50 M14,24 H34" fill="none" stroke="#bfe9df" stroke-width="2.3" stroke-linecap="round"/>
+  </g>
+  <text x="834" y="330" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#8b96ad">片段陆续到达</text>
+  <text x="834" y="348" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="10.5" fill="#aab4c8">边跑边补</text>
+
+  <rect x="112" y="374" width="394" height="32" rx="16" fill="#eef2fe"/>
+  <text x="309" y="395" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#4b5b7a">等得久，界面一直空着</text>
+  <rect x="652" y="374" width="438" height="32" rx="16" fill="#eef2fe"/>
+  <text x="871" y="395" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#4b5b7a">首字很早就出现</text>
+
+  <path d="M276,140 C277,134 277,134 283,133 C277,132 277,132 276,126 C275,132 275,132 269,133 C275,134 275,134 276,140 Z" fill="#25b3a0" opacity="0.45"/>
+  <path d="M1112,170 C1113,165 1113,165 1117,164 C1113,163 1113,163 1112,159 C1111,163 1111,163 1107,164 C1111,165 1111,165 1112,170 Z" fill="#8fa0ec" opacity="0.5"/>
 </svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-label="三代 RAG 演进">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#fbfcff"/><stop offset="0.55" stop-color="#f5f8ff"/><stop offset="1" stop-color="#edf1fd"/>
+    </linearGradient>
+    <radialGradient id="orbB"><stop offset="0" stop-color="#7d90e8" stop-opacity="0.16"/><stop offset="1" stop-color="#7d90e8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbG"><stop offset="0" stop-color="#25b3a0" stop-opacity="0.18"/><stop offset="1" stop-color="#25b3a0" stop-opacity="0"/></radialGradient>
+    <filter id="panel" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="9" stdDeviation="15" flood-color="#1f2a44" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8.5" markerHeight="8.5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6fd6"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="540" fill="url(#bg)"/>
+  <circle cx="150" cy="70" r="220" fill="url(#orbB)"/>
+  <circle cx="1170" cy="520" r="210" fill="url(#orbG)"/>
+
+  <text x="600" y="52" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="26" font-weight="800" fill="#1f2a44">三代 RAG：一代加一步</text>
+  <path d="M496,72 C536,80 664,80 704,70" fill="none" stroke="#25b3a0" stroke-width="4" stroke-linecap="round"/>
+
+  <g>
+    <path d="M68,94 H1132 A20,20 0 0 1 1152,114 V490 A24,24 0 0 1 1128,514 H66 A18,18 0 0 1 48,496 V120 A26,26 0 0 1 68,94 Z"
+          fill="#eef2fd" filter="url(#panel)"/>
+    <path d="M68,86 H1132 A20,20 0 0 1 1152,106 V490 A24,24 0 0 1 1128,514 H66 A18,18 0 0 1 48,496 V112 A26,26 0 0 1 68,86 Z"
+          fill="#ffffff" stroke="#e6ebfb" stroke-width="1.2"/>
+  </g>
+
+  <text x="150" y="168" font-family="Inter, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#25b3a0">① 朴素</text>
+  <text x="150" y="186" font-family="Inter, 'PingFang SC', sans-serif" font-size="10.5" fill="#aab4c8">三步走完</text>
+  <rect x="296" y="148" width="118" height="38" rx="12" fill="#e9f8f3"/>
+  <text x="355" y="172" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#3f7f74">索引</text>
+  <rect x="462" y="148" width="118" height="38" rx="12" fill="#eef2fe"/>
+  <text x="521" y="172" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#4b5b7a">检索</text>
+  <rect x="628" y="148" width="118" height="38" rx="12" fill="#eaf0fd"/>
+  <text x="687" y="172" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#4b5b7a">生成</text>
+  <text x="778" y="172" font-family="Inter, 'PingFang SC', sans-serif" font-size="11.5" fill="#aab4c8">查一次就直接答</text>
+
+  <text x="150" y="300" font-family="Inter, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#5b6fd6">② 高级</text>
+  <text x="150" y="318" font-family="Inter, 'PingFang SC', sans-serif" font-size="10.5" fill="#aab4c8">前后各加一步</text>
+  <rect x="296" y="280" width="104" height="38" rx="12" fill="#e9f8f3"/>
+  <text x="348" y="304" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#3f7f74">改写</text>
+  <rect x="430" y="280" width="104" height="38" rx="12" fill="#eef2fe"/>
+  <text x="482" y="304" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#4b5b7a">混合检索</text>
+  <rect x="564" y="280" width="104" height="38" rx="12" fill="#eaf0fd"/>
+  <text x="616" y="304" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#4b5b7a">重排</text>
+  <rect x="698" y="280" width="104" height="38" rx="12" fill="#eef2fe"/>
+  <text x="750" y="304" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#4b5b7a">生成</text>
+
+  <text x="150" y="432" font-family="Inter, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#25b3a0">③ 模块化</text>
+  <text x="150" y="450" font-family="Inter, 'PingFang SC', sans-serif" font-size="10.5" fill="#aab4c8">骨架不动，挂模块</text>
+  <rect x="296" y="412" width="106" height="38" rx="12" fill="#e9f8f3"/>
+  <text x="349" y="436" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#3f7f74">路由</text>
+  <rect x="416" y="412" width="106" height="38" rx="12" fill="#eef2fe"/>
+  <text x="469" y="436" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#4b5b7a">记忆</text>
+  <rect x="536" y="412" width="106" height="38" rx="12" fill="#eaf0fd"/>
+  <text x="589" y="436" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#4b5b7a">检索</text>
+  <rect x="656" y="412" width="106" height="38" rx="12" fill="#eef2fe"/>
+  <text x="709" y="436" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#4b5b7a">重排</text>
+  <rect x="776" y="412" width="106" height="38" rx="12" fill="#e9f8f3"/>
+  <text x="829" y="436" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" fill="#3f7f74">工具</text>
+
+  <path d="M424,167 H452" fill="none" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+  <path d="M590,167 H618" fill="none" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+  
+  
+  
+  
+  <path d="M406,299 H424" fill="none" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+  <path d="M540,299 H558" fill="none" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+  <path d="M674,299 H692" fill="none" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+
+  <path d="M412,431 H404 M532,431 H524 M652,431 H644 M772,431 H764" fill="none" stroke="#25b3a0" stroke-width="2.2"
+        stroke-linecap="round" opacity="0.6"/>
+
+  <path d="M268,352 V392" fill="none" stroke="#dfe6fa" stroke-width="2" stroke-linecap="round"/>
+  <path d="M268,392 L263,384 M268,392 L273,384" fill="none" stroke="#dfe6fa" stroke-width="2" stroke-linecap="round"/>
+  <path d="M268,218 V256" fill="none" stroke="#dfe6fa" stroke-width="2" stroke-linecap="round"/>
+  <path d="M268,256 L263,248 M268,256 L273,248" fill="none" stroke="#dfe6fa" stroke-width="2" stroke-linecap="round"/>
+
+  <path d="M330,492 L322,502 M342,498 L334,508" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+  <path d="M870,492 L878,502 M858,498 L866,508" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+  <rect x="352" y="486" width="496" height="30" rx="15" fill="#eef2fe"/>
+  <text x="600" y="506" text-anchor="middle" font-family="Inter, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#4b5b7a">模块挂得越多，可控性越强</text>
+</svg>

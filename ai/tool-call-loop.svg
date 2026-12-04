@@ -1,48 +1,143 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="LangChain 工具调用循环">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="工具调用循环">
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#fbfcff"/>
+      <stop offset="0.55" stop-color="#f5f8ff"/>
+      <stop offset="1" stop-color="#edf1fd"/>
+    </linearGradient>
+    <radialGradient id="orbB">
+      <stop offset="0" stop-color="#7d90e8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#7d90e8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbG">
+      <stop offset="0" stop-color="#25b3a0" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#25b3a0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="panel" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="9" stdDeviation="15" flood-color="#1f2a44" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6fd6"/>
+    </marker>
+    <marker id="arwG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#25b3a0"/>
     </marker>
   </defs>
 
-  <rect x="0.5" y="0.5" width="1199" height="429" rx="16" fill="#ffffff" stroke="#e5e7eb"/>
+  <rect x="0" y="0" width="1200" height="480" fill="url(#bg)"/>
+  <circle cx="180" cy="90" r="230" fill="url(#orbB)"/>
+  <circle cx="1150" cy="470" r="210" fill="url(#orbG)"/>
 
-  <text x="40" y="48" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#111827">工具调用循环：模型提要求，运行时执行，结果回填</text>
+  <text x="600" y="52" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="26" font-weight="800" fill="#1f2a44">模型提要求，运行时执行，结果回填</text>
+  <path d="M512,70 C552,78 648,78 688,68" fill="none" stroke="#25b3a0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M478,40 L466,33 M486,50 L474,43" stroke="#25b3a0" stroke-width="2.6" stroke-linecap="round" opacity="0.7"/>
+  <path d="M720,42 L732,35 M712,52 L724,45" stroke="#8fa0ec" stroke-width="2.6" stroke-linecap="round" opacity="0.85"/>
+
+  <g>
+    <path d="M68,94 H1132 A20,20 0 0 1 1152,114 V414 A24,24 0 0 1 1128,438 H66 A18,18 0 0 1 48,420 V120 A26,26 0 0 1 68,94 Z"
+          fill="#eef2fd" filter="url(#panel)"/>
+    <path d="M68,86 H1132 A20,20 0 0 1 1152,106 V414 A24,24 0 0 1 1128,438 H66 A18,18 0 0 1 48,420 V112 A26,26 0 0 1 68,86 Z"
+          fill="#ffffff" stroke="#e6ebfb" stroke-width="1.2"/>
+  </g>
+  <rect x="968" y="78" width="66" height="18" rx="3" fill="#e9f8f3" stroke="#bfe9df" stroke-width="1"
+        opacity="0.9" transform="rotate(-11 1001 87)"/>
+
+  <!-- 最终回答 -->
+  <ellipse cx="200" cy="240" rx="64" ry="40" fill="#e9f8f3"/>
+  <g transform="translate(162,214)">
+    <path d="M14,0 H62 A14,14 0 0 1 76,14 V34 A14,14 0 0 1 62,48 H34 L22,60 L24,48 H14 A14,14 0 0 1 0,34 V14 A14,14 0 0 1 14,0 Z"
+          fill="#ffffff" stroke="#bfe9df" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M18,20 H58 M18,30 H44" fill="none" stroke="#bfe9df" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  <circle cx="238" cy="212" r="11" fill="#16a34a"/>
+  <path d="M233,212 L237,216 L244,208" fill="none" stroke="#ffffff" stroke-width="2.4"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="200" y="300" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" fill="#8b96ad">最终回答</text>
+
+  <path d="M392,240 H252" fill="none" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arwG)"/>
 
   <!-- 模型 -->
-  <rect x="35" y="88" width="240" height="110" rx="10" fill="#f8fafc" stroke="#d8dee4"/>
-  <text x="51" y="118" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#2496ed">模型（LLM）</text>
-  <text x="51" y="146" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#4b5563">输出 AIMessage</text>
-  <text x="51" y="170" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#4b5563">里面带 tool_calls</text>
-
-  <line x1="277" y1="143" x2="311" y2="143" stroke="#9ca3af" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <ellipse cx="430" cy="240" rx="62" ry="38" fill="#eef2fe"/>
+  <g transform="translate(398,212)">
+    <path d="M32,12 V4" fill="none" stroke="#5b6fd6" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="32" cy="4" r="4" fill="#25b3a0"/>
+    <rect x="6" y="12" width="52" height="40" rx="14" fill="#ffffff" stroke="#5b6fd6" stroke-width="2.4"/>
+    <circle cx="22" cy="32" r="4.4" fill="#5b6fd6"/>
+    <circle cx="42" cy="32" r="4.4" fill="#5b6fd6"/>
+    <path d="M26,42 H38" fill="none" stroke="#5b6fd6" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M2,22 V34 M62,22 V34" fill="none" stroke="#5b6fd6" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <text x="430" y="300" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" fill="#8b96ad">模型</text>
+  <text x="430" y="318" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="10.5" fill="#aab4c8">输出 tool_calls</text>
 
   <!-- 运行时 -->
-  <rect x="315" y="88" width="230" height="110" rx="10" fill="#f8fafc" stroke="#d8dee4"/>
-  <text x="331" y="118" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#6b7280">Agent 运行时</text>
-  <text x="331" y="146" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#4b5563">按 name 找到工具</text>
-  <text x="331" y="170" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#4b5563">执行函数、校验参数</text>
-
-  <line x1="547" y1="143" x2="581" y2="143" stroke="#9ca3af" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <ellipse cx="838" cy="150" rx="66" ry="40" fill="#e9f8f3"/>
+  <g transform="translate(802,120)">
+    <circle cx="36" cy="30" r="11" fill="none" stroke="#25b3a0" stroke-width="2.6"/>
+    <path d="M36,10 V17 M36,43 V50 M16,30 H23 M49,30 H56 M22,16 L27,21 M45,39 L50,44 M50,16 L45,21 M27,39 L22,44"
+          fill="none" stroke="#25b3a0" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="62" cy="52" r="7.5" fill="#ffffff" stroke="#5b6fd6" stroke-width="2.4"/>
+    <circle cx="62" cy="52" r="2.6" fill="#5b6fd6"/>
+    <path d="M62,42 V45 M62,59 V62 M52,52 H55 M69,52 H72" fill="none" stroke="#5b6fd6" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="838" y="210" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" fill="#8b96ad">Agent 运行时</text>
+  <text x="838" y="226" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="10.5" fill="#aab4c8">按 name 找工具</text>
 
   <!-- ToolMessage -->
-  <rect x="585" y="88" width="270" height="110" rx="10" fill="#f8fafc" stroke="#d8dee4"/>
-  <text x="601" y="118" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#d97706">ToolMessage</text>
-  <text x="601" y="146" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#4b5563">结果 + tool_call_id</text>
-  <text x="601" y="170" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#4b5563">追加进消息列表</text>
+  <ellipse cx="838" cy="318" rx="58" ry="40" fill="#eaf0fd"/>
+  <g transform="translate(812,286)">
+    <path d="M8,0 H38 L52,14 V56 A8,8 0 0 1 44,64 H8 A8,8 0 0 1 0,56 V8 A8,8 0 0 1 8,0 Z"
+          fill="#ffffff" stroke="#5b6fd6" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M38,0 V14 H52" fill="none" stroke="#5b6fd6" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M12,26 H40 M12,36 H40 M12,46 H26" fill="none" stroke="#c9d4f3" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M12,46 H26" fill="none" stroke="#25b3a0" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  <text x="838" y="374" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" fill="#8b96ad">ToolMessage</text>
+  <text x="838" y="392" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="10.5" fill="#aab4c8">结果 + tool_call_id</text>
 
-  <line x1="857" y1="143" x2="891" y2="143" stroke="#9ca3af" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <!-- 三段循环 -->
+  <path d="M470,220 C560,190 660,156 776,150" fill="none" stroke="#5b6fd6" stroke-width="2.4"
+        stroke-linecap="round" marker-end="url(#arw)"/>
+  <text x="616" y="172" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="11" fill="#8b96ad">提要求</text>
 
-  <!-- 再推理 -->
-  <rect x="895" y="88" width="285" height="110" rx="10" fill="#f8fafc" stroke="#d8dee4"/>
-  <text x="911" y="118" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#16a34a">模型再推理</text>
-  <text x="911" y="146" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#4b5563">没有 tool_calls 就收尾</text>
-  <text x="911" y="170" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#4b5563">输出最终回答</text>
+  <path d="M838,238 V278" fill="none" stroke="#5b6fd6" stroke-width="2.4"
+        stroke-linecap="round" marker-end="url(#arw)"/>
+  <text x="852" y="264" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="11" fill="#8b96ad">执行</text>
 
-  <path d="M1037,200 L1037,252 L155,252 L155,204" fill="none" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
-  <text x="596" y="242" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#6b7280">还有 tool_calls 就再来一轮</text>
+  <path d="M786,312 C700,308 556,296 474,264" fill="none" stroke="#5b6fd6" stroke-width="2.4"
+        stroke-linecap="round" marker-end="url(#arw)"/>
+  <text x="616" y="292" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="11" fill="#8b96ad">回填</text>
 
-  <text x="44" y="308" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#374151">create_agent 会自动跑这个循环：你只要把 tools=[...] 传进去，剩下的交给它</text>
-  <text x="44" y="336" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#374151">一次回复里可以有多个 tool_calls，运行时会逐个执行，再一起回填</text>
-  <text x="44" y="364" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#374151">工具执行失败时，错误同样作为一条 ToolMessage 回给模型，模型可以换个参数重试</text>
+  <!-- 结论 -->
+  <path d="M330,404 L322,414 M342,410 L334,420" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+  <path d="M870,404 L878,414 M858,410 L866,420" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+  <rect x="372" y="398" width="456" height="30" rx="15" fill="#eef2fe"/>
+  <text x="600" y="418" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" font-weight="600" fill="#4b5b7a">没有 tool_calls 就收尾，有就再来一轮</text>
+
+  <!-- 点缀 -->
+  <g transform="translate(1092,362)">
+    <path d="M-13,0 H13 L9.5,15 H-9.5 Z" fill="#eef2fe" stroke="#c9d4f3" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M0,-2 C-9,-9 -8,-22 -1,-29 C6,-22 7,-9 0,-2 Z" fill="#8fd8c8" opacity="0.85"/>
+    <path d="M-1,-3 C-11,-6 -19,-15 -19,-24 C-9,-21 -2,-12 -1,-3 Z" fill="#25b3a0" opacity="0.45"/>
+    <path d="M1,-3 C11,-6 19,-15 19,-24 C9,-21 2,-12 1,-3 Z" fill="#25b3a0" opacity="0.3"/>
+  </g>
+  <path d="M258,146 C259,140 259,140 265,139 C259,138 259,138 258,132 C257,138 257,138 251,139 C257,140 257,140 258,146 Z"
+        fill="#25b3a0" opacity="0.5"/>
+  <path d="M1004,232 C1005,227 1005,227 1009,226 C1005,225 1005,225 1004,221 C1003,225 1003,225 999,226 C1003,227 1003,227 1004,232 Z"
+        fill="#8fa0ec" opacity="0.5"/>
+  <path d="M118,340 C119,335 119,335 123,334 C119,333 119,333 118,329 C117,333 117,333 113,334 C117,335 117,335 118,340 Z"
+        fill="#25b3a0" opacity="0.4"/>
+  <path d="M132,398 h12 M138,392 v12" stroke="#c9d4f3" stroke-width="2" stroke-linecap="round"/>
 </svg>
