@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="LLM 与工具节点组成的循环">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.55" y2="1">
+      <stop offset="0" stop-color="#fbfcff"/>
+      <stop offset="0.55" stop-color="#f5f8ff"/>
+      <stop offset="1" stop-color="#ecf1fd"/>
+    </linearGradient>
+    <radialGradient id="gl1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5b6fd6" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#5b6fd6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gl2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#25b3a0" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#25b3a0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="panel" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#1f2a44" flood-opacity="0.07"/>
+    </filter>
+    <marker id="arw" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6fd6"/>
+    </marker>
+    <marker id="arwT" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#25b3a0"/>
+    </marker>
+    <g id="sym-star">
+      <path d="M0,-5 L1.3,-1.3 L5,0 L1.3,1.3 L0,5 L-1.3,1.3 L-5,0 L-1.3,-1.3 z" fill="#25b3a0" opacity="0.5"/>
+    </g>
+    <g id="sym-robot">
+      <rect x="6" y="10" width="34" height="30" rx="10" fill="#ffffff" stroke="#5b6fd6" stroke-width="2.4"/>
+      <circle cx="17" cy="24" r="3.1" fill="#5b6fd6"/>
+      <circle cx="29" cy="24" r="3.1" fill="#5b6fd6"/>
+      <path d="M18,32 Q23,36 28,32" fill="none" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M23,10 L23,4" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="23" cy="3" r="2.6" fill="#25b3a0"/>
+    </g>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="480" fill="url(#bg)"/>
+  <circle cx="1080" cy="430" r="230" fill="url(#gl1)"/>
+  <circle cx="150" cy="60" r="200" fill="url(#gl2)"/>
+
+  <text x="600" y="62" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="26" font-weight="800" fill="#1f2a44">LLM 决定下一步去哪</text>
+  <path d="M508,86 C542,95 662,95 694,84" fill="none" stroke="#25b3a0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M474,48 L462,41 M482,58 L470,51" stroke="#25b3a0" stroke-width="2.6" stroke-linecap="round" opacity="0.7"/>
+  <path d="M730,50 L742,43 M722,60 L734,53" stroke="#8fa0ec" stroke-width="2.6" stroke-linecap="round" opacity="0.85"/>
+  <use href="#sym-star" transform="translate(340,74) scale(0.9)"/>
+  <use href="#sym-star" transform="translate(880,52) scale(0.7)"/>
+
+  <rect x="48" y="108" width="1104" height="300" rx="18" fill="#eef2fd"/>
+  <rect x="48" y="100" width="1104" height="300" rx="26" fill="#ffffff" stroke="#e6ebfb" filter="url(#panel)"/>
+
+  <rect x="225" y="186" width="150" height="44" rx="13" fill="#e9f8f3"/>
+  <text x="300" y="213" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="13" font-weight="600" fill="#3f7f74">用户问题</text>
+
+  <rect x="475" y="186" width="150" height="44" rx="13" fill="#eaf0fd"/>
+  <text x="550" y="213" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="13" font-weight="600" fill="#4b5b7a">LLM 节点</text>
+
+  <rect x="825" y="186" width="150" height="44" rx="13" fill="#eef2fe"/>
+  <text x="900" y="213" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="13" font-weight="600" fill="#4b5b7a">最终回答</text>
+
+  <rect x="475" y="310" width="150" height="44" rx="13" fill="#e9f8f3"/>
+  <text x="550" y="337" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="13" font-weight="600" fill="#3f7f74">工具节点</text>
+
+  <path d="M379,208 L469,208" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+  <path d="M629,208 L819,208" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+  <text x="724" y="196" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="11.5" fill="#6b7ba0">没有 tool_calls</text>
+
+  <path d="M550,234 L550,302" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+  <text x="564" y="274" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="11.5" fill="#6b7ba0">有 tool_calls</text>
+
+  <path d="M629,332 L672,332 L672,166 L550,166 L550,182" fill="none" stroke="#25b3a0" stroke-width="2.2"
+        stroke-linecap="round" stroke-dasharray="7 6" marker-end="url(#arwT)"/>
+  <text x="686" y="252" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="11.5" fill="#1c8a7d">结果回灌</text>
+
+  <use href="#sym-robot" transform="translate(1030,300) scale(1.5)"/>
+  <ellipse cx="1053" cy="378" rx="44" ry="12" fill="#e9f8f3" opacity="0.8"/>
+  <use href="#sym-star" transform="translate(1012,180) scale(0.8)"/>
+
+  <ellipse cx="144" cy="352" rx="36" ry="11" fill="#eef2fe"/>
+  <g transform="translate(120,286)">
+    <rect x="0" y="0" width="48" height="36" rx="13" fill="#ffffff" stroke="#5b6fd6" stroke-width="2.2"/>
+    <path d="M14,36 L16,47 L25,36" fill="#ffffff" stroke="#5b6fd6" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M11,13 L37,13 M11,22 L29,22" stroke="#cbd6f4" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <rect x="420" y="430" width="360" height="32" rx="16" fill="#eef2fe"/>
+  <text x="600" y="451" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" font-weight="600" fill="#4b5b7a">一圈一圈转，转到不用工具</text>
+</svg>

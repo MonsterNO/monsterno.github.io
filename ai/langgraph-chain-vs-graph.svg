@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="链式流程与图流程的对比">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.55" y2="1">
+      <stop offset="0" stop-color="#fbfcff"/>
+      <stop offset="0.55" stop-color="#f5f8ff"/>
+      <stop offset="1" stop-color="#ecf1fd"/>
+    </linearGradient>
+    <radialGradient id="gl1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5b6fd6" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#5b6fd6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gl2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#25b3a0" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#25b3a0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="panel" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#1f2a44" flood-opacity="0.07"/>
+    </filter>
+    <marker id="arw" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8.5" markerHeight="8.5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6fd6"/>
+    </marker>
+    <g id="sym-star">
+      <path d="M0,-5 L1.3,-1.3 L5,0 L1.3,1.3 L0,5 L-1.3,1.3 L-5,0 L-1.3,-1.3 z" fill="#25b3a0" opacity="0.5"/>
+    </g>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="480" fill="url(#bg)"/>
+  <circle cx="94" cy="52" r="210" fill="url(#gl1)"/>
+  <circle cx="1130" cy="440" r="230" fill="url(#gl2)"/>
+
+  <text x="600" y="62" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="26" font-weight="800" fill="#1f2a44">链是一条线，图能有分支</text>
+  <path d="M486,86 C520,95 664,95 704,84" fill="none" stroke="#25b3a0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M452,48 L440,41 M460,58 L448,51" stroke="#25b3a0" stroke-width="2.6" stroke-linecap="round" opacity="0.7"/>
+  <path d="M740,50 L752,43 M732,60 L744,53" stroke="#8fa0ec" stroke-width="2.6" stroke-linecap="round" opacity="0.85"/>
+  <use href="#sym-star" transform="translate(300,72) scale(0.9)"/>
+  <use href="#sym-star" transform="translate(912,52) scale(0.7)"/>
+
+  <!-- 左：链 -->
+  <rect x="48" y="108" width="536" height="306" rx="18" fill="#eef2fd"/>
+  <rect x="48" y="100" width="536" height="306" rx="26" fill="#ffffff" stroke="#e6ebfb" filter="url(#panel)"/>
+  <circle cx="86" cy="140" r="15" fill="#5b6fd6"/>
+  <text x="86" y="145" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="15" font-weight="700" fill="#ffffff">1</text>
+  <text x="112" y="146" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="16" font-weight="700" fill="#1f2a44">链 · Chain</text>
+
+  <rect x="86" y="250" width="92" height="38" rx="12" fill="#e9f8f3"/>
+  <text x="132" y="274" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" font-weight="600" fill="#3f7f74">输入</text>
+  <rect x="204" y="250" width="92" height="38" rx="12" fill="#eef2fe"/>
+  <text x="250" y="274" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" font-weight="600" fill="#4b5b7a">检索</text>
+  <rect x="322" y="250" width="92" height="38" rx="12" fill="#eaf0fd"/>
+  <text x="368" y="274" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" font-weight="600" fill="#4b5b7a">LLM</text>
+  <rect x="440" y="250" width="92" height="38" rx="12" fill="#e9f8f3"/>
+  <text x="486" y="274" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" font-weight="600" fill="#3f7f74">输出</text>
+
+  <path d="M180,269 L200,269" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+  <path d="M298,269 L318,269" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+  <path d="M416,269 L436,269" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+
+  <text x="316" y="340" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" font-weight="600" fill="#4b5b7a">跑完就结束，不会回头</text>
+  <use href="#sym-star" transform="translate(508,378) scale(0.65)"/>
+
+  <!-- 右：图 -->
+  <rect x="616" y="100" width="536" height="306" rx="18" fill="#ffffff" stroke="#e6ebfb" filter="url(#panel)"/>
+  <circle cx="654" cy="140" r="15" fill="#5b6fd6"/>
+  <text x="654" y="145" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="15" font-weight="700" fill="#ffffff">2</text>
+  <text x="680" y="146" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="16" font-weight="700" fill="#1f2a44">图 · Graph</text>
+
+  <rect x="836" y="192" width="96" height="38" rx="12" fill="#eaf0fd"/>
+  <text x="884" y="216" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" font-weight="600" fill="#4b5b7a">判断</text>
+
+  <path d="M884,232 L884,254 L758,254 L758,264" fill="none" stroke="#5b6fd6" stroke-width="2.2"
+        stroke-linecap="round" marker-end="url(#arw)"/>
+  <path d="M884,254 L1010,254 L1010,264" fill="none" stroke="#5b6fd6" stroke-width="2.2"
+        stroke-linecap="round" marker-end="url(#arw)"/>
+
+  <rect x="710" y="266" width="96" height="38" rx="12" fill="#e9f8f3"/>
+  <text x="758" y="290" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" font-weight="600" fill="#3f7f74">工具</text>
+  <rect x="962" y="266" width="96" height="38" rx="12" fill="#e9f8f3"/>
+  <text x="1010" y="290" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" font-weight="600" fill="#3f7f74">回答</text>
+
+  <path d="M710,285 L672,285 L672,211 L832,211" fill="none" stroke="#25b3a0" stroke-width="2.2"
+        stroke-linecap="round" stroke-dasharray="7 6" marker-end="url(#arw)"/>
+
+  <text x="884" y="340" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" font-weight="600" fill="#4b5b7a">转一圈再回来，才叫图</text>
+  <use href="#sym-star" transform="translate(1078,378) scale(0.65)"/>
+
+  <rect x="420" y="430" width="360" height="32" rx="16" fill="#eef2fe"/>
+  <text x="600" y="451" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" font-weight="600" fill="#4b5b7a">分支和回路，正是图的底子</text>
+</svg>

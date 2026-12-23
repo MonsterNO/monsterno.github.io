@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="稠密检索与稀疏检索对同一句问话的差异">
+  <defs>
+    <filter id="panel" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#1f2a44" flood-opacity="0.07"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1f2a44" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arw" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8.5" markerHeight="8.5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6fd6"/>
+    </marker>
+    <g id="sym-check">
+      <circle cx="8" cy="8" r="8" fill="#16a34a"/>
+      <path d="M4.5,8.5 L7,11 L11.8,5.4" fill="none" stroke="#ffffff" stroke-width="1.9"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="sym-cross">
+      <circle cx="8" cy="8" r="8" fill="#d97706"/>
+      <path d="M5.4,5.4 L10.6,10.6 M10.6,5.4 L5.4,10.6" fill="none" stroke="#ffffff" stroke-width="1.9"
+            stroke-linecap="round"/>
+    </g>
+    <g id="sym-star">
+      <path d="M0,-5 L1.3,-1.3 L5,0 L1.3,1.3 L0,5 L-1.3,1.3 L-5,0 L-1.3,-1.3 z" fill="#25b3a0" opacity="0.55"/>
+    </g>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="480" fill="#f7f9ff"/>
+
+  <text x="600" y="62" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="26" font-weight="800" fill="#1f2a44">同一句问话，两路打不同的靶</text>
+  <path d="M478,86 C512,95 664,95 706,84" fill="none" stroke="#25b3a0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M444,48 L432,41 M452,58 L440,51" stroke="#25b3a0" stroke-width="2.6" stroke-linecap="round" opacity="0.7"/>
+  <path d="M742,50 L754,43 M734,60 L746,53" stroke="#8fa0ec" stroke-width="2.6" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- 左：稀疏 -->
+  <rect x="48" y="100" width="536" height="306" rx="18" fill="#ffffff" stroke="#e6ebfb" filter="url(#panel)"/>
+  <circle cx="86" cy="140" r="15" fill="#5b6fd6"/>
+  <text x="86" y="145" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="15" font-weight="700" fill="#ffffff">1</text>
+  <text x="112" y="146" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="16" font-weight="700" fill="#1f2a44">稀疏检索 · BM25</text>
+
+  <rect x="104" y="166" width="424" height="44" rx="14" fill="#f7f9ff" stroke="#dbe3f9"/>
+  <text x="316" y="193" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="13.5" fill="#33405c">灵台方寸山在哪个洲</text>
+
+  <path d="M316,216 L316,244" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+
+  <rect x="104" y="252" width="424" height="72" rx="12" fill="#ffffff" stroke="#e6ebfb" filter="url(#soft)"/>
+  <use href="#sym-check" transform="translate(124,272) scale(1.15)"/>
+  <text x="152" y="286" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="13.5" font-weight="700" fill="#1f2a44">灵台方寸山 · 斜月三星洞</text>
+  <text x="152" y="306" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="11.5" fill="#6b7ba0">BM25 分数 6.12，首位命中</text>
+  <use href="#sym-star" transform="translate(496,266) scale(0.8)"/>
+
+  <rect x="160" y="344" width="312" height="32" rx="16" fill="#e9f8f3"/>
+  <text x="316" y="365" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" font-weight="600" fill="#1c8a7d">名词一字不差，捞得准</text>
+  <path d="M138,356 L126,350 M144,366 L132,360" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" opacity="0.7"/>
+  <path d="M494,356 L506,350 M488,366 L500,360" stroke="#25b3a0" stroke-width="2.4" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- 右：稠密 -->
+  <rect x="616" y="100" width="536" height="306" rx="18" fill="#ffffff" stroke="#e6ebfb" filter="url(#panel)"/>
+  <circle cx="654" cy="140" r="15" fill="#5b6fd6"/>
+  <text x="654" y="145" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="15" font-weight="700" fill="#ffffff">2</text>
+  <text x="680" y="146" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="16" font-weight="700" fill="#1f2a44">稠密检索 · 向量</text>
+
+  <rect x="672" y="166" width="424" height="44" rx="14" fill="#f7f9ff" stroke="#dbe3f9"/>
+  <text x="884" y="193" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="13.5" fill="#33405c">灵台方寸山在哪个洲</text>
+
+  <path d="M884,216 L884,244" stroke="#5b6fd6" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arw)"/>
+
+  <rect x="672" y="252" width="424" height="72" rx="12" fill="#ffffff" stroke="#e6ebfb" filter="url(#soft)"/>
+  <use href="#sym-cross" transform="translate(692,272) scale(1.15)"/>
+  <text x="720" y="286" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="13.5" font-weight="700" fill="#1f2a44">花果山 · 水帘洞</text>
+  <text x="720" y="306" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="11.5" fill="#6b7ba0">Cosine 0.55，仙山被混成一片</text>
+  <use href="#sym-star" transform="translate(1064,266) scale(0.8)"/>
+
+  <rect x="728" y="344" width="312" height="32" rx="16" fill="#f1eefe"/>
+  <text x="884" y="365" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" font-weight="600" fill="#6b4ea8">换了说法能中，专名会漏</text>
+  <path d="M706,356 L694,350 M712,366 L700,360" stroke="#8b6fd0" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+  <path d="M1062,356 L1074,350 M1056,366 L1068,360" stroke="#8b6fd0" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+
+  <rect x="420" y="430" width="360" height="32" rx="16" fill="#eef2fe"/>
+  <text x="600" y="451" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+        font-size="12.5" font-weight="600" fill="#4b5b7a">名词交给稀疏，说法交给稠密</text>
+</svg>
